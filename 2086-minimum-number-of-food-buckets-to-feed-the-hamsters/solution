@@ -1,0 +1,378 @@
+# Lab Notebook: LeetCode 2086 — Minimum Number of Buckets for Hamsters
+
+**Date:** 7 December 2026  
+**Topic:** Greedy on Strings — Coverage with Shared Resources  
+**Language:** C++  
+**Difficulty:** Medium
+
+---
+
+## 1. Problem Statement (In My Own Words)
+
+We are given a string `h` containing:
+
+- `'H'` — a hamster.
+- `'.'` — an empty cell where a bucket can be placed.
+
+Each hamster needs a bucket in an adjacent cell (left or right).
+
+A single bucket can feed multiple hamsters if it is adjacent to them.
+
+Return the minimum number of buckets needed to feed all hamsters. If it is impossible, return `-1`.
+
+---
+
+## 2. My First Attempt: Two Pointers
+
+### My hypothesis
+
+The answer depends only on the distances between hamsters.
+
+### My approach
+
+1. Store all hamster positions in a vector.
+2. Use two pointers `i` and `j` to compare neighbouring hamsters.
+3. Calculate the gap between their positions.
+4. Handle different gaps:
+   - Gap = 1 (`HH`): Check the boundaries and add two buckets or return `-1`.
+   - Gap = 2 (`H.H`): Add one bucket.
+   - Gap > 2: Add one bucket.
+
+### Result
+
+**Wrong Answer.**
+
+I was counting buckets based on the distance between hamster pairs instead of considering which buckets could feed multiple hamsters.
+
+---
+
+## 3. Why My First Attempt Failed
+
+| # | Failure | Example | Root Cause |
+|---|---|---|---|
+| 1 | Overcounting chains | `H.H.H.H` | Counted one bucket per pair instead of recognizing that a bucket can feed two adjacent hamsters. |
+| 2 | Last hamster ignored | `H.` | The loop handled only `n - 1` pairs, so the final hamster was never processed. |
+| 3 | Single hamster ignored | `H` | The single hamster never entered the loop, so the answer incorrectly became `0`. |
+| 4 | Index mix-up | `HamsterIndex[j] != n2 - 1` | Compared a string position with the number of hamsters instead of the string length `n`. |
+| 5 | Out-of-bounds access | `j++` followed by `HamsterIndex[j]` | `j` could become equal to `n2` before accessing the vector. |
+| 6 | Lost information | `.HH.` and `HHH` | The vector of hamster positions did not preserve which cells were empty or already occupied by buckets. |
+
+### Core diagnosis
+
+The main problem was not just a collection of coding bugs.
+
+I compressed the original string into a list of hamster positions and lost the information that actually matters:
+
+- Which neighbouring cells are empty?
+- Which cells already contain buckets?
+- Which hamsters have already been fed?
+
+The indexing errors were implementation bugs, but the real flaw was my problem-solving approach.
+
+**Important lesson:** A correct solution must track the placement of buckets, not just the distances between hamsters.
+
+---
+
+## 4. How I Arrived at the Greedy Solution
+
+### Step 1: Brute-force a small example
+
+Consider:
+
+```text
+H.H.H.H
+```
+
+My original approach counted three buckets.
+
+But by placing buckets at positions `1` and `5`, we can feed all four hamsters.
+
+```text
+H B H . H B H
+```
+
+The optimal answer is `2`, not `3`.
+
+This showed that counting hamster pairs independently was incorrect.
+
+### Step 2: Identify the actual decision
+
+For every hamster, I need to decide:
+
+> Should I place a bucket on its left or right?
+
+### Step 3: Determine which choice is better
+
+Suppose a hamster has an empty cell on both sides.
+
+Placing a bucket on the right is better because it may also feed a hamster that I have not processed yet.
+
+Placing a bucket on the left can only help hamsters that have already been processed.
+
+Therefore, **prefer placing a bucket on the right whenever possible.**
+
+This is the greedy choice.
+
+### Step 4: Track bucket placements
+
+Instead of creating another data structure, I can modify the string itself.
+
+Use `'B'` to represent a bucket.
+
+For example:
+
+```text
+H.H  →  HBH
+```
+
+Now, if the cell to the left of a hamster contains `'B'`, I know that the hamster is already fed.
+
+### Step 5: Process hamsters from left to right
+
+For each hamster:
+
+1. If it is already fed by a bucket on the left, skip it.
+2. Otherwise, if the right cell is empty, place a bucket there.
+3. Otherwise, if the left cell is empty, place a bucket there.
+4. If neither side is available, return `-1`.
+
+This greedy order ensures that every bucket is placed only when it is necessary.
+
+---
+
+## 5. Final C++ Solution
+
+```cpp
+class Solution {
+public:
+    int minimumBuckets(string h) {
+        int n = h.size();
+        int ans = 0;
+
+        for (int i = 0; i < n; i++) {
+
+            // Skip cells that are not hamsters
+            if (h[i] != 'H') {
+                continue;
+            }
+
+            // Already fed by a bucket on the left
+            if (i > 0 && h[i - 1] == 'B') {
+                continue;
+            }
+
+            // Prefer placing a bucket on the right
+            if (i + 1 < n && h[i + 1] == '.') {
+                h[i + 1] = 'B';
+                ans++;
+            }
+
+            // Otherwise, place a bucket on the left
+            else if (i > 0 && h[i - 1] == '.') {
+                h[i - 1] = 'B';
+                ans++;
+            }
+
+            // No adjacent empty cell is available
+            else {
+                return -1;
+            }
+        }
+
+        return ans;
+    }
+};
+```
+
+### Complexity Analysis
+
+- **Time Complexity:** `O(n)` — each character is processed at most once.
+- **Auxiliary Space Complexity:** `O(1)` — no additional data structure is used.
+
+Note: The solution modifies a local copy of the string. If the input is passed by value, the string copy itself requires `O(n)` space.
+
+---
+
+## 6. Dry Runs
+
+### Example 1: `H.H.H.H`
+
+Initial string:
+
+```text
+H.H.H.H
+```
+
+| Index | Character | Decision | Buckets |
+|---|---|---|---|
+| 0 | H | Place bucket on right | 1 |
+| 2 | H | Already fed by left bucket | 1 |
+| 4 | H | Place bucket on right | 2 |
+| 6 | H | Already fed by left bucket | 2 |
+
+Final string:
+
+```text
+HBH.HBH
+```
+
+Answer: `2`
+
+### Example 2: `.HH.`
+
+Initial string:
+
+```text
+.HH.
+```
+
+| Index | Character | Decision | Buckets |
+|---|---|---|---|
+| 1 | H | Place bucket on left | 1 |
+| 2 | H | Already fed by left bucket | 1 |
+
+Final string:
+
+```text
+BHH.
+```
+
+Answer: `1`
+
+### Example 3: `HHH`
+
+```text
+HHH
+```
+
+- First hamster: No empty cell on either side.
+- Return `-1`.
+
+Answer: `-1`
+
+### Example 4: `H`
+
+```text
+H
+```
+
+- The hamster has no adjacent cell.
+- Return `-1`.
+
+Answer: `-1`
+
+### Example 5: `H.`
+
+```text
+H.
+```
+
+- Place a bucket on the right.
+- The hamster is fed.
+
+Final string:
+
+```text
+HB
+```
+
+Answer: `1`
+
+---
+
+## 7. Pattern Recognition
+
+### When should I think about greedy?
+
+Look for these signals:
+
+- Every element needs to be covered by something adjacent or nearby.
+- A resource can be shared by multiple elements.
+- The objective is to minimize the number of resources used.
+- A decision made for the current element may also help a future element.
+- A locally optimal choice can be shown to be safe.
+
+### Why my two-pointer instinct was misleading
+
+Two pointers are useful when I need to track a window, compare pairs, or process sorted elements.
+
+But here, the cost is shared.
+
+The hamster pairs are not independent. A single bucket can feed multiple hamsters.
+
+Therefore, counting resources per pair leads to overcounting.
+
+**Whenever resources are shared, count the resources themselves, not the pairs they serve.**
+
+---
+
+## 8. Questions to Ask Before Coding a Greedy Problem
+
+1. **What is the actual decision?**  
+   Here, I choose whether to place a bucket on the left or right.
+
+2. **Does one choice dominate the other?**  
+   Here, placing a bucket on the right keeps future options open.
+
+3. **What information must I remember?**  
+   Here, I need to know which cells already contain buckets.
+
+4. **Can I test a small example manually?**  
+   Here, `H.H.H.H` exposed the flaw in my original approach.
+
+5. **Can I prove that my greedy choice is safe?**  
+   Here, placing a bucket on the right is never worse than placing it on the left when both are available.
+
+6. **Am I counting resources or pairs?**  
+   Here, I must count buckets, not hamster pairs.
+
+---
+
+## 9. Similar Problems to Practise
+
+| Problem | Main Concept |
+|---|---|
+| LeetCode 605 — Can Place Flowers | Greedy placement with adjacency constraints |
+| LeetCode 452 — Minimum Number of Arrows to Burst Balloons | Greedy interval coverage |
+| LeetCode 135 — Candy | Greedy constraints and minimum allocation |
+| LeetCode 134 — Gas Station | Greedy feasibility |
+| LeetCode 1221 — Split a String in Balanced Strings | Greedy counting |
+
+---
+
+## 10. Lessons to Carry Forward
+
+### What I did well
+
+- I noticed the relationship between hamster gaps.
+- I tried to identify a pattern instead of immediately jumping into a complex solution.
+- I eventually recognized that the problem required a greedy decision.
+
+### What I need to improve
+
+- I should manually test a small example before coding.
+- I should not discard useful information from the original input.
+- I should identify the actual decision before choosing a data structure.
+- I should verify edge cases such as a single hamster, adjacent hamsters, and hamsters at the boundaries.
+
+### Rules to Remember
+
+**Rule 1:** If resources are shared, count resources, not pairs.
+
+**Rule 2:** When a choice can help the future without hurting the past, prefer the choice that preserves future options.
+
+**Rule 3:** Before coding a greedy solution, ask why the locally optimal choice is safe.
+
+**Rule 4:** A data structure should preserve the information required to make decisions.
+
+**Rule 5:** Always dry-run a small example before trusting a formula.
+
+---
+
+## Final Takeaway
+
+My original approach failed because I focused on the distances between hamsters instead of the placement of buckets.
+
+The correct approach is to process the string from left to right, skip already-fed hamsters, and greedily place a bucket on the right whenever possible.
+
+The key insight is that **a bucket is a shared resource, and the right placement can help both the current hamster and a future hamster.**
