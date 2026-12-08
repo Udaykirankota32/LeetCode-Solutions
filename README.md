@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0198-house-robber](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,4 +55,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
