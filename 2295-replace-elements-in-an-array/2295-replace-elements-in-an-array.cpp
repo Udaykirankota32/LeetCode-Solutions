@@ -6,11 +6,12 @@ public:
         for(int i=0;i<n;i++){
             mp[nums[i]]=i;
         }
-        for (auto each:operations){
+        for (const auto& each:operations){
            if(mp.find(each[0])!=mp.end()){
-                auto it=mp.find(each[0]);
-                nums[it->second]=each[1];
-                mp[each[1]]=it->second;
+                int i = mp[each[0]];
+                mp.erase(each[0]);      
+                nums[i] = each[1];
+                mp[each[1]] = i; 
            }
         }
         return nums;
