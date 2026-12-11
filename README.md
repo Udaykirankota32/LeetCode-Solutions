@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2301-match-substring-after-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -25,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
