@@ -33,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0365-water-and-jug-problem](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0458-poor-pigs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0458-poor-pigs/) | Hard |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2256-minimum-average-difference](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -72,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -121,4 +124,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0458-poor-pigs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0458-poor-pigs/) | Hard |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 <!---LeetCode Topics End-->
