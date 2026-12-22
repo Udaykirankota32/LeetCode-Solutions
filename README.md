@@ -63,6 +63,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0198-house-robber](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0322-coin-change/) | Medium |
+| [0485-max-consecutive-ones](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
