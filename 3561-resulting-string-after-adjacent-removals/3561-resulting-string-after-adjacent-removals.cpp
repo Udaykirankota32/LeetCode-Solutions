@@ -1,17 +1,31 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string st;
-        for (char c : s) {
-            if (!st.empty()) {
-                int d = abs(st.back() - c);
-                if (d == 1 || d == 25) {
-                    st.pop_back();
-                    continue;
-                }
+        stack<char> st;
+        for(char each:s){
+            if(st.empty()){
+                st.push(each);
             }
-            st.push_back(c);
+            else{
+             auto top=st.top();
+             int topV=top-'a';
+             int eachV=each-'a';
+             if(abs(topV-eachV)==1 || abs(topV-eachV)==25){
+                st.pop();
+             }
+             else{
+                st.push(each);
+             }
+            }
+
         }
-        return st;
+        string ans="";
+        while(!st.empty()){
+            ans+=st.top();
+            st.pop();
+        }
+         reverse(ans.begin(),ans.end());
+         return ans;
+        
     }
 };
