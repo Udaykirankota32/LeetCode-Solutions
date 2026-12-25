@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [1004-max-consecutive-ones-iii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0322-coin-change](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0322-coin-change/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [1004-max-consecutive-ones-iii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -98,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -175,4 +178,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 <!---LeetCode Topics End-->
