@@ -41,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0319-bulb-switcher](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0365-water-and-jug-problem](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0458-poor-pigs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0458-poor-pigs/) | Hard |
+| [0672-bulb-switcher-ii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -111,6 +112,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0322-coin-change](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0322-coin-change/) | Medium |
 | [0365-water-and-jug-problem](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0365-water-and-jug-problem/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -123,6 +125,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0365-water-and-jug-problem](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0365-water-and-jug-problem/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Bézout's Lemma
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -168,4 +171,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
