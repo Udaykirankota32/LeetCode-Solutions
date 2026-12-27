@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -46,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0458-poor-pigs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0458-poor-pigs/) | Hard |
 | [0672-bulb-switcher-ii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -97,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2295-replace-elements-in-an-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
