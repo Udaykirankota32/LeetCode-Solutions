@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -34,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -48,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0365-water-and-jug-problem](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0365-water-and-jug-problem/) | Medium |
 | [0458-poor-pigs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0458-poor-pigs/) | Hard |
 | [0672-bulb-switcher-ii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3894-traffic-signal-color](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
@@ -80,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -116,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0238-product-of-array-except-self](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Divide and Conquer
