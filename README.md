@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0072-edit-distance](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0072-edit-distance/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -58,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0070-climbing-stairs/) | Easy |
+| [0072-edit-distance](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0072-edit-distance/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0198-house-robber](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0322-coin-change/) | Medium |
