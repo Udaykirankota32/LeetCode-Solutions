@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -20,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0072-edit-distance](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/0072-edit-distance/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Udaykirankota32/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
